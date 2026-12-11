@@ -1,0 +1,176 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #0f1117;
+  color: #f1f5f9;
+  font-family: Arial, sans-serif;
+}
+
+.app {
+  max-width: 1400px;
+  margin: auto;
+  padding: 30px;
+}
+
+.header {
+  margin-bottom: 30px;
+}
+
+.header h1 {
+  color: #ef4444;
+  font-size: 32px;
+  margin-bottom: 8px;
+}
+
+.header p {
+  color: #94a3b8;
+}
+
+.video-input {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+input {
+  width: 100%;
+  min-width: 0;
+  background: #1e222d;
+  border: 1px solid #343a46;
+  color: white;
+  padding: 14px;
+  border-radius: 8px;
+  font-size: 15px;
+  outline: none;
+}
+
+input:focus {
+  border-color: #ef4444;
+}
+
+button {
+  background: #dc2626;
+  color: white;
+  padding: 12px 22px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  white-space: nowrap;
+  font-weight: 600;
+}
+
+button:hover {
+  background: #b91c1c;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.workspace {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.video-panel,
+.chat-panel {
+  background: #171a23;
+  border: 1px solid #2d3340;
+  padding: 20px;
+  border-radius: 14px;
+  min-width: 0;
+}
+
+iframe {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: none;
+  border-radius: 10px;
+}
+
+.placeholder {
+  aspect-ratio: 16 / 9;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  background: #222631;
+  color: #94a3b8;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+.success {
+  color: #4ade80;
+}
+
+.messages {
+  height: 450px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  padding: 10px 0;
+}
+
+.message {
+  padding: 15px;
+  border-radius: 10px;
+  max-width: 90%;
+  overflow-wrap: anywhere;
+}
+
+.message p {
+  white-space: pre-wrap;
+  line-height: 1.6;
+  margin-bottom: 0;
+}
+
+.message.user {
+  background: #374151;
+  align-self: flex-end;
+}
+
+.message.assistant {
+  background: #242936;
+  align-self: flex-start;
+}
+
+.empty-chat {
+  color: #94a3b8;
+  text-align: center;
+  margin-top: 50px;
+}
+
+.chat-input {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.error {
+  color: #fca5a5;
+  background: #450a0a;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+@media (max-width: 768px) {
+  .workspace {
+    grid-template-columns: 1fr;
+  }
+
+  .app {
+    padding: 15px;
+  }
+
+  .video-input {
+    flex-direction: column;
+  }
+}

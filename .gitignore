@@ -1,0 +1,16 @@
+@"
+.env
+.env.*
+!.env.example
+.gitignore-backup
+venv/
+.venv/
+__pycache__/
+*.pyc
+node_modules/
+dist/
+.ipynb_checkpoints/
+*.faiss
+*.pkl
+*.log
+"@ | Set-Content -Encoding ascii .gitignore
